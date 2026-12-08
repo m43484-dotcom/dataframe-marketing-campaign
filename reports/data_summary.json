@@ -1,0 +1,291 @@
+{
+  "columns": [
+    "Age",
+    "Gender",
+    "Impressions",
+    "Clicks",
+    "Signed_In"
+  ],
+  "total": {
+    "file_count": 30,
+    "row_count": 14161077,
+    "impressions": 70796776,
+    "clicks": 1379880,
+    "signed_in_rows": 8882710,
+    "invalid_rows": 0,
+    "click_through_rate": 0.01949071805190677
+  },
+  "files": [
+    {
+      "file": "marketing_campaign.csv",
+      "rows": 452766,
+      "impressions": 2262917,
+      "clicks": 41725,
+      "signed_in_rows": 316916,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018438590544858694
+    },
+    {
+      "file": "nyt1.csv",
+      "rows": 440370,
+      "impressions": 2200239,
+      "clicks": 40630,
+      "signed_in_rows": 308287,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018466175720001327
+    },
+    {
+      "file": "nyt10.csv",
+      "rows": 451763,
+      "impressions": 2262073,
+      "clicks": 46490,
+      "signed_in_rows": 248754,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020551945052171172
+    },
+    {
+      "file": "nyt11.csv",
+      "rows": 396308,
+      "impressions": 1982087,
+      "clicks": 36757,
+      "signed_in_rows": 276942,
+      "invalid_rows": 0,
+      "click_through_rate": 0.01854459466209102
+    },
+    {
+      "file": "nyt12.csv",
+      "rows": 452283,
+      "impressions": 2260782,
+      "clicks": 46359,
+      "signed_in_rows": 249286,
+      "invalid_rows": 0,
+      "click_through_rate": 0.02050573651064101
+    },
+    {
+      "file": "nyt13.csv",
+      "rows": 438092,
+      "impressions": 2189746,
+      "clicks": 45089,
+      "signed_in_rows": 241270,
+      "invalid_rows": 0,
+      "click_through_rate": 0.02059097265162261
+    },
+    {
+      "file": "nyt14.csv",
+      "rows": 430126,
+      "impressions": 2150865,
+      "clicks": 44003,
+      "signed_in_rows": 236095,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020458280738214624
+    },
+    {
+      "file": "nyt15.csv",
+      "rows": 462841,
+      "impressions": 2313441,
+      "clicks": 47710,
+      "signed_in_rows": 254672,
+      "invalid_rows": 0,
+      "click_through_rate": 0.02062295947897526
+    },
+    {
+      "file": "nyt16.csv",
+      "rows": 440338,
+      "impressions": 2200912,
+      "clicks": 40235,
+      "signed_in_rows": 308039,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018281058034124036
+    },
+    {
+      "file": "nyt17.csv",
+      "rows": 421974,
+      "impressions": 2111971,
+      "clicks": 43934,
+      "signed_in_rows": 231672,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020802368971922437
+    },
+    {
+      "file": "nyt18.csv",
+      "rows": 449898,
+      "impressions": 2247924,
+      "clicks": 46505,
+      "signed_in_rows": 247976,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020687976995663555
+    },
+    {
+      "file": "nyt19.csv",
+      "rows": 458441,
+      "impressions": 2295559,
+      "clicks": 42449,
+      "signed_in_rows": 321335,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018491792195277926
+    },
+    {
+      "file": "nyt2.csv",
+      "rows": 478066,
+      "impressions": 2387223,
+      "clicks": 43802,
+      "signed_in_rows": 334864,
+      "invalid_rows": 0,
+      "click_through_rate": 0.01834851624670171
+    },
+    {
+      "file": "nyt20.csv",
+      "rows": 452493,
+      "impressions": 2262518,
+      "clicks": 41870,
+      "signed_in_rows": 316823,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018505930118567014
+    },
+    {
+      "file": "nyt21.csv",
+      "rows": 370328,
+      "impressions": 1851162,
+      "clicks": 34131,
+      "signed_in_rows": 258977,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018437608377872925
+    },
+    {
+      "file": "nyt22.csv",
+      "rows": 437567,
+      "impressions": 2188461,
+      "clicks": 45065,
+      "signed_in_rows": 240786,
+      "invalid_rows": 0,
+      "click_through_rate": 0.02059209645499737
+    },
+    {
+      "file": "nyt23.csv",
+      "rows": 448917,
+      "impressions": 2244258,
+      "clicks": 46341,
+      "signed_in_rows": 247312,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020648695470841586
+    },
+    {
+      "file": "nyt24.csv",
+      "rows": 455365,
+      "impressions": 2273371,
+      "clicks": 46846,
+      "signed_in_rows": 250369,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020606403442289006
+    },
+    {
+      "file": "nyt25.csv",
+      "rows": 445228,
+      "impressions": 2225650,
+      "clicks": 45860,
+      "signed_in_rows": 245574,
+      "invalid_rows": 0,
+      "click_through_rate": 0.02060521645362029
+    },
+    {
+      "file": "nyt26.csv",
+      "rows": 440112,
+      "impressions": 2197805,
+      "clicks": 40918,
+      "signed_in_rows": 307794,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018617666262475515
+    },
+    {
+      "file": "nyt27.csv",
+      "rows": 449935,
+      "impressions": 2249486,
+      "clicks": 41752,
+      "signed_in_rows": 315363,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018560684529710342
+    },
+    {
+      "file": "nyt28.csv",
+      "rows": 764510,
+      "impressions": 3819108,
+      "clicks": 70532,
+      "signed_in_rows": 535141,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018468186812208506
+    },
+    {
+      "file": "nyt29.csv",
+      "rows": 362234,
+      "impressions": 1813177,
+      "clicks": 37157,
+      "signed_in_rows": 199102,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020492759394146298
+    },
+    {
+      "file": "nyt30.csv",
+      "rows": 459472,
+      "impressions": 2296556,
+      "clicks": 42585,
+      "signed_in_rows": 321534,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018542983493544246
+    },
+    {
+      "file": "nyt31.csv",
+      "rows": 736380,
+      "impressions": 3681762,
+      "clicks": 75636,
+      "signed_in_rows": 405501,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020543424588552982
+    },
+    {
+      "file": "nyt5.csv",
+      "rows": 444843,
+      "impressions": 2223914,
+      "clicks": 45547,
+      "signed_in_rows": 243499,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020480558151079582
+    },
+    {
+      "file": "nyt6.csv",
+      "rows": 428330,
+      "impressions": 2143988,
+      "clicks": 44155,
+      "signed_in_rows": 235769,
+      "invalid_rows": 0,
+      "click_through_rate": 0.020594798105213277
+    },
+    {
+      "file": "nyt7.csv",
+      "rows": 463196,
+      "impressions": 2316326,
+      "clicks": 42465,
+      "signed_in_rows": 323690,
+      "invalid_rows": 0,
+      "click_through_rate": 0.01833291168859651
+    },
+    {
+      "file": "nyt8.csv",
+      "rows": 442857,
+      "impressions": 2215850,
+      "clicks": 40990,
+      "signed_in_rows": 309624,
+      "invalid_rows": 0,
+      "click_through_rate": 0.018498544576573323
+    },
+    {
+      "file": "nyt9.csv",
+      "rows": 786044,
+      "impressions": 3927645,
+      "clicks": 72342,
+      "signed_in_rows": 549744,
+      "invalid_rows": 0,
+      "click_through_rate": 0.01841867073017037
+    }
+  ],
+  "validation_examples": []
+}
